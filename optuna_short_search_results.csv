@@ -1,0 +1,3 @@
+model,cv_auc,valid_auc,best_params
+LightGBM_optuna,0.948166390449321,0.9478957232513501,"{""n_estimators"": 719, ""learning_rate"": 0.12091736855652731, ""max_depth"": 8, ""num_leaves"": 167, ""min_child_samples"": 189, ""subsample"": 0.8754255529230608, ""colsample_bytree"": 0.80161035720527}"
+CatBoost_optuna,0.9476029222001484,0.947614818012479,"{""iterations"": 651, ""learning_rate"": 0.07951372868523597, ""depth"": 10, ""l2_leaf_reg"": 1.5361668595762257}"

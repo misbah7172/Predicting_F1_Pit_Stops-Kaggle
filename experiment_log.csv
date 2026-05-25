@@ -1,0 +1,4 @@
+model,roc_auc,brier_score,best_model,random_state,train_rows,feature_count
+HistGradientBoosting,0.9433660149462327,0.07463804419013113,HistGradientBoosting,42,439140,37
+Random Forest,0.9394885933887797,0.0904357602924667,HistGradientBoosting,42,439140,37
+Logistic Regression,0.8934375896808062,0.1321420674831597,HistGradientBoosting,42,439140,37
